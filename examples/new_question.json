@@ -1,0 +1,9 @@
+{
+  "template": "books",
+  "query_site": "East",
+  "delta": -2,
+  "sites": [
+    {"name": "East", "a": 8, "b": 7, "c": 4, "d": 3},
+    {"name": "West", "a": 7, "b": 9, "c": 8, "d": 5}
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "unedited": "East has 56 + 4 = 60 books per order.\nFinal answer: 180",
+  "critical": "East has 54 + 4 = 58 books per order.\nFinal answer: 174",
+  "noncritical": "The edit is at West. East has 56 + 4 = 60 books per order.\nFinal answer: 180"
+}

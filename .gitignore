@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+reproduced/
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+new_result.json

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this version when referring to the CAPE-CoT experiment records."
+type: dataset
+title: "CAPE-CoT experiment records and reproduction code"
+version: "v2026.12.04"
+date-released: 2026-12-05
+authors:
+  - given-names: Fuhong
+    family-names: Cai
+  - given-names: Lichao
+    family-names: Wang
+  - given-names: Yifan
+    family-names: Wang
+  - given-names: Jingjing
+    family-names: Zhou
+repository-code: "https://github.com/hile1921/CAPE-CoT-reproducibility"
+url: "https://github.com/hile1921/CAPE-CoT-reproducibility/releases/tag/v2026.12.04"
